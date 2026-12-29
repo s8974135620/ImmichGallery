@@ -27,16 +27,24 @@ jobs:
           set -euo pipefail
           rm -rf build
           mkdir -p build/release
-          xcodebuild archive \
-            -project ImmichGallery.xcodeproj \
-            -scheme ImmichGallery \
-            -configuration Release \
-            -archivePath build/ImmichGallery.xcarchive \
-            -destination "generic/platform=macOS" \
-            -clonedSourcePackagesDirPath build/SourcePackages \
-            CODE_SIGN_STYLE=Manual \
-            CODE_SIGN_IDENTITY="-" \
+          COMMON_ARGS=(
+            -project ImmichGallery.xcodeproj
+            -scheme ImmichGallery
+            -configuration Release
+            -archivePath build/ImmichGallery.xcarchive
+            -destination "generic/platform=macOS"
+            -clonedSourcePackagesDirPath build/SourcePackages
+            ARCHS=arm64
+            ONLY_ACTIVE_ARCH=NO
+            CODE_SIGN_STYLE=Manual
+            CODE_SIGN_IDENTITY="-"
             DEVELOPMENT_TEAM=""
+          )
+          if ! xcodebuild archive "${COMMON_ARGS[@]}" SWIFT_COMPILATION_MODE=singlefile SWIFT_OPTIMIZATION_LEVEL=-O; then
+            echo "Retrying with -Onone to work around Swift 6.3.3 IRGen crash..."
+            rm -rf build/ImmichGallery.xcarchive
+            xcodebuild archive "${COMMON_ARGS[@]}" SWIFT_COMPILATION_MODE=singlefile SWIFT_OPTIMIZATION_LEVEL=-Onone
+          fi
 
           cp -R build/ImmichGallery.xcarchive/Products/Applications/ImmichGallery.app build/release/ImmichGallery.app
 
