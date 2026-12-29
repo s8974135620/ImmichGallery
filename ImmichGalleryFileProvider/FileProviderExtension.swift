@@ -72,6 +72,7 @@ final class FileProviderExtension: NSObject, NSFileProviderReplicatedExtension, 
 
     /// Rebuilt when the configuration or the credential changes, so nothing of an earlier key is kept.
     func engine() throws -> ProviderEngine {
+        let domainID = self.domainID
         let route = FinderAccess.proxyRoute(for: domainID)
         guard !route.isPaused else { throw Self.proxyBlocked }
         guard FinderAccess.isDomainIdentifier(domainID), let configuration = FinderAccess.loadConfiguration(domainID),
@@ -103,7 +104,6 @@ final class FileProviderExtension: NSObject, NSFileProviderReplicatedExtension, 
         scope.register(session)
         let client = ImmichClient(serverURL: configuration.serverURL, apiURL: configuration.apiURL, credential: credential,
                                   session: session, proxy: proxy, sessionScope: scope)
-        let domainID = domainID
         let manager = Unchecked(NSFileProviderManager(for: domain))
         let engine = ProviderEngine(
             remote: ImmichProviderRemote(client: client, userID: configuration.userID),
