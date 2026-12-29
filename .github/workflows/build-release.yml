@@ -1,0 +1,83 @@
+name: Build ImmichGallery (zh-Hant + ja + Immich Icon)
+
+on:
+  push:
+    branches:
+      - feat/i18n-zh-hant-ja
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-macos:
+    runs-on: macos-26
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: |
+          ls -d /Applications/Xcode*.app || true
+          xcodebuild -version
+
+      - name: Archive ImmichGallery (Release, ad-hoc signed)
+        run: |
+          set -euo pipefail
+          rm -rf build
+          mkdir -p build/release
+          xcodebuild archive \
+            -project ImmichGallery.xcodeproj \
+            -scheme ImmichGallery \
+            -configuration Release \
+            -archivePath build/ImmichGallery.xcarchive \
+            -destination "generic/platform=macOS" \
+            -clonedSourcePackagesDirPath build/SourcePackages \
+            CODE_SIGN_STYLE=Manual \
+            CODE_SIGN_IDENTITY="-" \
+            DEVELOPMENT_TEAM=""
+
+          cp -R build/ImmichGallery.xcarchive/Products/Applications/ImmichGallery.app build/release/ImmichGallery.app
+
+          # Verify zh-Hant and ja localizations exist inside the built bundle
+          ls -la build/release/ImmichGallery.app/Contents/Resources/*.lproj
+
+      - name: Package DMG and ZIP
+        run: |
+          set -euo pipefail
+          VERSION=$(defaults read "$PWD/build/release/ImmichGallery.app/Contents/Info.plist" CFBundleShortVersionString)
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+
+          ditto -c -k --keepParent build/release/ImmichGallery.app "build/release/ImmichGallery-${VERSION}-zh-ja.zip"
+
+          mkdir -p build/dmg-staging
+          ditto build/release/ImmichGallery.app build/dmg-staging/ImmichGallery.app
+          ln -s /Applications build/dmg-staging/Applications
+          hdiutil create -volname "Immich Gallery" -srcfolder build/dmg-staging -ov -format UDZO "build/release/ImmichGallery-${VERSION}-zh-ja.dmg"
+          hdiutil verify "build/release/ImmichGallery-${VERSION}-zh-ja.dmg"
+          ls -lh build/release/
+
+      - name: Upload Build Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ImmichGallery-macos-zh-ja
+          path: |
+            build/release/*.dmg
+            build/release/*.zip
+
+      - name: Publish to GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          TAG="custom-i18n-latest"
+          NOTES="ImmichGallery ${VERSION} custom build with Traditional Chinese (zh-Hant), Japanese (ja), and official Immich app icon. Ad-hoc signed: after dragging to /Applications, run 'xattr -cr /Applications/ImmichGallery.app' once if macOS Gatekeeper blocks launch."
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" build/release/*.dmg build/release/*.zip --clobber
+            gh release edit "$TAG" --notes "$NOTES" --title "ImmichGallery ${VERSION} (zh-Hant / ja / Immich Icon)"
+          else
+            gh release create "$TAG" build/release/*.dmg build/release/*.zip \
+              --title "ImmichGallery ${VERSION} (zh-Hant / ja / Immich Icon)" \
+              --notes "$NOTES"
+          fi
