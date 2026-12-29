@@ -70,7 +70,7 @@ struct MetadataDateEditor: View {
                     .environment(\.timeZone, timeZone)
                 if ids.count > 1 { Text("All selected items will receive the same date and time.").font(.caption) }
             }
-            Picker("Time zone", selection: Binding(get: { zone }, set: changeTimeZone)) {
+            Picker("Time zone", selection: Binding(get: { zone }, set: { changeTimeZone($0) })) {
                 if !TimeZone.knownTimeZoneIdentifiers.contains(zone) { Text(zone).tag(zone) }
                 ForEach(TimeZone.knownTimeZoneIdentifiers, id: \.self) { name in Text(name).tag(name) }
             }
@@ -125,7 +125,7 @@ struct MetadataLocationEditor: View {
             Text("Assign Location").font(.title2)
             HStack {
                 TextField("Search for a place", text: $query).onSubmit { search() }
-                Button("Search", action: search).disabled(searching || query.trimmingCharacters(in: .whitespaces).isEmpty)
+                Button("Search") { search() }.disabled(searching || query.trimmingCharacters(in: .whitespaces).isEmpty)
             }
             if let error { Text(error).foregroundStyle(.red) }
             if !results.isEmpty {
