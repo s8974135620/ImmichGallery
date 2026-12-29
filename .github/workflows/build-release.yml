@@ -39,6 +39,7 @@ jobs:
             CODE_SIGN_STYLE=Manual
             CODE_SIGN_IDENTITY="-"
             DEVELOPMENT_TEAM=""
+            ENABLE_HARDENED_RUNTIME=NO
           )
           if ! xcodebuild archive "${COMMON_ARGS[@]}" SWIFT_COMPILATION_MODE=singlefile SWIFT_OPTIMIZATION_LEVEL=-O; then
             echo "Retrying with -Onone to work around Swift 6.3.3 IRGen crash..."
@@ -47,6 +48,20 @@ jobs:
           fi
 
           cp -R build/ImmichGallery.xcarchive/Products/Applications/ImmichGallery.app build/release/ImmichGallery.app
+
+          # Re-sign Sparkle.framework and its helpers ad-hoc so Team ID matches the ad-hoc main app
+          # (prevents dyld crash: "mapping process and mapped file (non-platform) have different Team IDs").
+          APP_BUNDLE="build/release/ImmichGallery.app"
+          SPARKLE="$APP_BUNDLE/Contents/Frameworks/Sparkle.framework"
+          codesign --force --sign - "$SPARKLE/Versions/B/XPCServices/Installer.xpc"
+          codesign --force --sign - --preserve-metadata=entitlements "$SPARKLE/Versions/B/XPCServices/Downloader.xpc"
+          codesign --force --sign - "$SPARKLE/Versions/B/Autoupdate"
+          codesign --force --sign - "$SPARKLE/Versions/B/Updater.app"
+          codesign --force --sign - "$SPARKLE"
+          codesign --force --sign - --preserve-metadata=entitlements "$APP_BUNDLE"
+          codesign --verify --deep --strict --verbose=2 "$APP_BUNDLE"
+          codesign -dvvv "$APP_BUNDLE" 2>&1 || true
+          codesign -dvvv "$SPARKLE" 2>&1 || true
 
           # Verify zh-Hant and ja localizations exist inside the built bundle
           ls -la build/release/ImmichGallery.app/Contents/Resources/*.lproj
