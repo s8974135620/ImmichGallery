@@ -8,6 +8,18 @@
             "state": "translated",
             "value": "Il Finder è in attesa delle impostazioni proxy per questo server. Apri Immich Gallery per riconnetterti."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder 正在等待此伺服器的代理伺服器設定。請開啟 Immich Gallery 以重新連線。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder はこのサーバーのプロキシ設定を待機しています。再接続するには Immich Gallery を開いてください。"
+          }
         }
       }
     },
@@ -17,6 +29,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Per l’autenticazione SOCKS5, inserisci un nome utente e una password di massimo 255 byte ciascuno."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "若要進行 SOCKS5 驗證，請輸入各不超過 255 位元組的使用者名稱與密碼。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOCKS5 認証には、それぞれ 255 バイト以下のユーザー名とパスワードを入力してください。"
           }
         }
       }
@@ -28,6 +52,18 @@
             "state": "translated",
             "value": "Impossibile connettersi tramite il proxy. Controlla l’indirizzo del proxy e verifica che possa raggiungere il server."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法透過代理伺服器連線。請檢查代理伺服器位址以及是否能連線至伺服器。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロキシ経由で接続できませんでした。プロキシアドレスとサーバーに到達できるかを確認してください。"
+          }
         }
       }
     },
@@ -37,6 +73,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Impossibile stabilire una connessione sicura al server Immich tramite il proxy. Controlla il certificato HTTPS del server."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法透過 Proxy 與 Immich 伺服器建立安全連線。請檢查伺服器的 HTTPS 憑證。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロキシ経由でImmichサーバへの安全な接続を確立できませんでした。サーバのHTTPS証明書を確認してください。"
           }
         }
       }
@@ -48,6 +96,18 @@
             "state": "translated",
             "value": "Inserisci il nome host o l’indirizzo IP del proxy e una porta da 1 a 65535. Se inserisci una password, indica anche il nome utente."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請輸入 Proxy 主機名稱或 IP 位址，以及 1 到 65535 之間的連接埠。若提供密碼，請同時輸入使用者名稱。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロキシのホスト名またはIPアドレスと、1から65535のポートを入力してください。パスワードを指定する場合はユーザ名も入力してください。"
+          }
         }
       }
     },
@@ -57,6 +117,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Inserisci il nome host del server Immich. macOS può ignorare il proxy per gli indirizzi IP e per localhost."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請輸入 Immich 伺服器主機名稱。macOS 可能會對 IP 位址和 localhost 略過 Proxy。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Immichサーバのホスト名を入力してください。macOSではIPアドレスやlocalhostに対してプロキシをバイパスすることがあります。"
           }
         }
       }
@@ -68,6 +140,18 @@
             "state": "translated",
             "value": "Usa un indirizzo HTTPS del server Immich quando è attivo un proxy."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "啟用 Proxy 時，請使用 HTTPS 的 Immich 伺服器位址。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロキシが有効な場合は、HTTPSのImmichサーバアドレスを使用してください。"
+          }
         }
       }
     },
@@ -77,6 +161,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Il proxy ha rifiutato la connessione. Controlla il nome utente e la password del proxy."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Proxy 拒絕連線。請檢查 Proxy 使用者名稱與密碼。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "プロキシによって接続が拒否されました。プロキシのユーザ名とパスワードを確認してください。"
           }
         }
       }
@@ -114,6 +210,30 @@
                 "stringUnit": {
                   "state": "translated",
                   "value": "%lld items could not be added: %@."
+                }
+              }
+            }
+          }
+        },
+        "zh-Hant": {
+          "variations": {
+            "plural": {
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "無法加入 %lld 個項目：%@。"
+                }
+              }
+            }
+          }
+        },
+        "ja": {
+          "variations": {
+            "plural": {
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld個の項目を追加できませんでした: %@。"
                 }
               }
             }
@@ -158,6 +278,30 @@
               }
             }
           }
+        },
+        "zh-Hant": {
+          "variations": {
+            "plural": {
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "無法移除 %lld 個項目：%@。"
+                }
+              }
+            }
+          }
+        },
+        "ja": {
+          "variations": {
+            "plural": {
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld個の項目を削除できませんでした: %@。"
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -167,6 +311,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Album"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相簿"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アルバム"
           }
         }
       }
@@ -178,6 +334,18 @@
             "state": "translated",
             "value": "Le modifiche dal Finder sono disattivate per questo account nelle impostazioni di Immich Gallery."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此帳號已在 Immich Gallery「設定」中關閉來自 Finder 的變更。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このアカウントでは、Immich Galleryの「設定」でFinderからの変更がオフになっています。"
+          }
         }
       }
     },
@@ -187,6 +355,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Impossibile aggiungere l'elemento importato all'album."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法將輸入的項目加入相簿。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "読み込んだ項目をアルバムに追加できませんでした。"
           }
         }
       }
@@ -198,6 +378,18 @@
             "state": "translated",
             "value": "Impossibile raggiungere un server Immich a questo indirizzo. %@"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法連線至該位址的 Immich 伺服器。%@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "そのアドレスのImmichサーバに接続できませんでした。%@"
+          }
         }
       }
     },
@@ -207,6 +399,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Preferiti"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "喜好項目"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "お気に入り"
           }
         }
       }
@@ -218,6 +422,18 @@
             "state": "translated",
             "value": "L'accesso dal Finder non raggiunge la cartella condivisa di Immich Gallery. Reinstalla Immich Gallery."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder 存取無法連線至 Immich Gallery 的共享資料夾。請重新安裝 Immich Gallery。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FinderアクセスがImmich Galleryの共有フォルダに到達できません。Immich Galleryを再インストールしてください。"
+          }
         }
       }
     },
@@ -227,6 +443,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Immich non accetta questo tipo di file."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Immich 不接受這類檔案。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Immichはこの種類のファイルを受け付けません。"
           }
         }
       }
@@ -238,6 +466,18 @@
             "state": "translated",
             "value": "Non si possono aggiungere elementi a questa cartella."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法將項目加入此資料夾。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このフォルダには項目を追加できません。"
+          }
         }
       }
     },
@@ -247,6 +487,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Libreria"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "圖庫"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ライブラリ"
           }
         }
       }
@@ -258,6 +510,18 @@
             "state": "translated",
             "value": "Le nuove cartelle si possono creare solo in Album, dove ogni cartella è un album."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只能在「相簿」中建立新資料夾，每個資料夾皆代表一個相簿。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新規フォルダは「アルバム」内にのみ作成でき、各フォルダが1つのアルバムになります。"
+          }
         }
       }
     },
@@ -267,6 +531,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Solo il proprietario della foto può farlo."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "只有照片擁有者才能執行此操作。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この操作は写真の所有者のみが実行できます。"
           }
         }
       }
@@ -278,6 +554,18 @@
             "state": "translated",
             "value": "Apri Immich Gallery e riattiva l'accesso dal Finder in Impostazioni ▸ Finder."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請打開 Immich Gallery，並在「設定」▸「Finder」中重新開啟 Finder 存取。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Immich Galleryを開き、「設定」▸「Finder」でFinderアクセスを再度オンにしてください。"
+          }
         }
       }
     },
@@ -287,6 +575,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Le foto in Immich non si possono sostituire. Aggiungi invece il file modificato come nuovo elemento."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法取代 Immich 中的照片。請改為將編輯後的檔案加入為新項目。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Immich内の写真は置き換えられません。編集したファイルを新規項目として追加してください。"
           }
         }
       }
@@ -298,6 +598,18 @@
             "state": "translated",
             "value": "La rimozione dal Finder è disattivata per questo account nelle impostazioni di Immich Gallery."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此帳號已在 Immich Gallery「設定」中關閉從 Finder 移除的功能。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このアカウントでは、Immich Galleryの「設定」でFinderからの削除がオフになっています。"
+          }
         }
       }
     },
@@ -308,6 +620,18 @@
             "state": "translated",
             "value": "L'indirizzo del server non sembra valido."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "這似乎不是有效的伺服器位址。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "有効なサーバアドレスではないようです。"
+          }
         }
       }
     },
@@ -317,6 +641,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Il server ha risposto, ma non è un server Immich."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "伺服器有回應，但它不是 Immich。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "サーバから応答がありましたが、Immichではありません。"
           }
         }
       }
@@ -358,6 +694,30 @@
               }
             }
           }
+        },
+        "zh-Hant": {
+          "variations": {
+            "plural": {
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "伺服器傳回錯誤（%lld）。"
+                }
+              }
+            }
+          }
+        },
+        "ja": {
+          "variations": {
+            "plural": {
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "サーバからエラーが返されました（%lld）。"
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -367,6 +727,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Questo elemento è già in Immich ma non può essere mostrato qui."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此項目已存在於 Immich 中，但無法在此顯示。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この項目はすでにImmichにありますが、ここには表示できません。"
           }
         }
       }
@@ -378,6 +750,18 @@
             "state": "translated",
             "value": "Questa foto è già nell'Archivio di Immich, quindi non compare in Libreria né in Preferiti."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此照片已位於 Immich 的「封存」中，因此不會顯示在「圖庫」或「喜好項目」中。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この写真はすでにImmichの「アーカイブ」にあるため、「ライブラリ」や「お気に入り」には表示されません。"
+          }
         }
       }
     },
@@ -387,6 +771,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Eliminati di recente è disattivato su questo server, quindi le foto non si possono rimuovere dal Finder: Immich le eliminerebbe definitivamente."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此伺服器的「垃圾桶」已關閉，因此無法從 Finder 移除照片：Immich 會將其永久刪除。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このサーバの「ゴミ箱」がオフになっているため、Finderから写真を削除できません。Immichによって完全に削除されます。"
           }
         }
       }
@@ -398,6 +794,18 @@
             "state": "translated",
             "value": "Non puoi aggiungere o rimuovere elementi da questo album."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法加入項目至此相簿或從此相簿移除。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このアルバムへの項目の追加や削除はできません。"
+          }
         }
       }
     },
@@ -407,6 +815,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "La sessione è scaduta o le credenziali non sono corrette."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "工作階段已過期或登入憑證不正確。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "セッションの有効期限が切れているか、認証情報が間違っています。"
           }
         }
       }

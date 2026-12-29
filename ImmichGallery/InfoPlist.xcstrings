@@ -14,6 +14,18 @@
             "state": "translated",
             "value": "Immich Gallery si connette al tuo server Immich, che potrebbe trovarsi nella rete locale."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Immich Gallery 會連線至你的 Immich 伺服器，該伺服器可能位於區域網路中。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Immich GalleryはImmichサーバーに接続します。サーバーはローカルネットワーク上にある場合があります。"
+          }
         }
       }
     }

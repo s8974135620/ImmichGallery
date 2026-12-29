@@ -8,6 +8,18 @@
             "state": "translated",
             "value": "%@"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@"
+          }
         }
       }
     },
@@ -17,6 +29,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Album"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相簿"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アルバム"
           }
         }
       }
@@ -28,6 +52,18 @@
             "state": "translated",
             "value": "Album"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相簿"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アルバム"
+          }
         }
       }
     },
@@ -37,6 +73,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Scegli le foto in Immich Gallery con Mostra nel widget."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 Immich Gallery 中使用「在小工具中顯示」來選擇照片。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Immich Galleryで「ウィジェットに表示」を使って写真を選択します。"
           }
         }
       }
@@ -48,6 +96,18 @@
             "state": "translated",
             "value": "Scegli l’album da mostrare."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇要顯示的相簿。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "表示するアルバムを選択します。"
+          }
         }
       }
     },
@@ -57,6 +117,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Scegli la persona o l’animale da mostrare."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇要顯示的人物或寵物。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "表示する人物またはペットを選択します。"
           }
         }
       }
@@ -68,6 +140,18 @@
             "state": "translated",
             "value": "Scegli il luogo da mostrare."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇要顯示的地點。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "表示する撮影地を選択します。"
+          }
         }
       }
     },
@@ -77,6 +161,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Scegli quali foto mostra il widget."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇小工具要顯示的照片。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウィジェットに表示する写真を選択します。"
           }
         }
       }
@@ -88,6 +184,18 @@
             "state": "translated",
             "value": "Foto scelte"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已選擇的照片"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選択した写真"
+          }
         }
       }
     },
@@ -97,6 +205,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Modifica il widget per scegliere cosa mostrare."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編輯小工具以選擇顯示內容。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウィジェットを編集して表示する内容を選択します。"
           }
         }
       }
@@ -108,6 +228,18 @@
             "state": "translated",
             "value": "Preferiti"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "喜好項目"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "お気に入り"
+          }
         }
       }
     },
@@ -117,6 +249,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "In evidenza"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "精選"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "おすすめ"
           }
         }
       }
@@ -128,6 +272,18 @@
             "state": "translated",
             "value": "Foto in evidenza"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "精選照片"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "おすすめの写真"
+          }
         }
       }
     },
@@ -137,6 +293,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Quante foto e video hai e quanto è pieno il server."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你擁有的照片與影片數量，以及伺服器的空間使用情況。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "写真やビデオの数と、サーバの容量の使用状況。"
           }
         }
       }
@@ -148,6 +316,18 @@
             "state": "translated",
             "value": "Libreria"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "圖庫"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ライブラリ"
+          }
         }
       }
     },
@@ -157,6 +337,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Foto successiva"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下一張照片"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "次の写真"
           }
         }
       }
@@ -168,6 +360,18 @@
             "state": "translated",
             "value": "Apri Immich Gallery per caricare queste foto."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打開 Immich Gallery 以載入這些照片。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "これらの写真を読み込むにはImmich Galleryを開いてください。"
+          }
         }
       }
     },
@@ -177,6 +381,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Apri Immich Gallery per vedere qui la tua libreria."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打開 Immich Gallery 即可在此查看你的圖庫。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ここにライブラリを表示するにはImmich Galleryを開いてください。"
           }
         }
       }
@@ -188,6 +404,18 @@
             "state": "translated",
             "value": "Apri Immich Gallery per vedere qui le tue foto."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打開 Immich Gallery 即可在此查看你的照片。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ここに写真を表示するにはImmich Galleryを開いてください。"
+          }
         }
       }
     },
@@ -197,6 +425,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Persone"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "人物"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ピープル"
           }
         }
       }
@@ -208,6 +448,18 @@
             "state": "translated",
             "value": "Persona"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "人物"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "人物"
+          }
         }
       }
     },
@@ -217,6 +469,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mosaico di foto"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "照片馬賽克"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "フォトモザイク"
           }
         }
       }
@@ -228,6 +492,18 @@
             "state": "translated",
             "value": "Foto"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "照片"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "写真"
+          }
         }
       }
     },
@@ -237,6 +513,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Le foto di un album. Fai clic con il tasto destro sul widget per scegliere quale."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "來自相簿的照片。在小工具上按右鍵以選擇相簿。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アルバム内の写真です。ウィジェットを右クリックしてアルバムを選択します。"
           }
         }
       }
@@ -248,6 +536,18 @@
             "state": "translated",
             "value": "Le foto di una persona o di un animale. Fai clic con il tasto destro sul widget per scegliere chi."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "人物或寵物的照片。在小工具上按右鍵以選擇對象。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "人物やペットの写真です。ウィジェットを右クリックして対象を選択します。"
+          }
         }
       }
     },
@@ -257,6 +557,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Le foto scattate in un luogo. Fai clic con il tasto destro sul widget per scegliere dove."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在特定地點拍攝的照片。在小工具上按右鍵以選擇地點。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "特定の撮影地で撮影された写真です。ウィジェットを右クリックして場所を選択します。"
           }
         }
       }
@@ -268,6 +580,18 @@
             "state": "translated",
             "value": "Le foto che aggiungi con Mostra nel widget in Immich Gallery."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你在 Immich Gallery 中透過「在小工具中顯示」加入的照片。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Immich Galleryで「ウィジェットに表示」を使って追加した写真です。"
+          }
         }
       }
     },
@@ -277,6 +601,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Luogo"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "地點"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "撮影地"
           }
         }
       }
@@ -288,6 +624,18 @@
             "state": "translated",
             "value": "Server %@"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "伺服器 %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "サーバ %@"
+          }
         }
       }
     },
@@ -297,6 +645,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Spazio sul server: %@ di %@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "伺服器儲存空間：%@ / %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "サーバストレージ: %@ / %@"
           }
         }
       }
@@ -308,6 +668,18 @@
             "state": "translated",
             "value": "Più foto insieme. Fai clic con il tasto destro sul widget per scegliere quali."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一次顯示多張照片。在小工具上按右鍵以選擇照片。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一度に複数の写真を表示します。ウィジェットを右クリックして写真を選択します。"
+          }
         }
       }
     },
@@ -317,6 +689,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mostra"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "顯示"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "表示"
           }
         }
       }
@@ -328,6 +712,18 @@
             "state": "translated",
             "value": "Mostra ${source}"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "顯示 ${source}"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "${source}を表示"
+          }
         }
       }
     },
@@ -337,6 +733,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mostra ${source}: ${album}"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "顯示 ${source}：${album}"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "${source}：${album}を表示"
           }
         }
       }
@@ -348,6 +756,18 @@
             "state": "translated",
             "value": "Mostra ${source}: ${person}"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "顯示 ${source}：${person}"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "${source}：${person}を表示"
+          }
         }
       }
     },
@@ -357,6 +777,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mostra ${source}: ${place}"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "顯示 ${source}：${place}"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "${source}：${place}を表示"
           }
         }
       }
@@ -368,6 +800,18 @@
             "state": "translated",
             "value": "Non ci sono foto da mostrare qui."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "這裡沒有可顯示的照片。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ここに表示する写真はありません。"
+          }
         }
       }
     },
@@ -377,6 +821,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "I ricordi di oggi e i momenti migliori della tua libreria."
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "來自你圖庫的今日回憶與精選內容。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ライブラリの今日のメモリーとハイライト。"
           }
         }
       }
@@ -388,6 +844,18 @@
             "state": "translated",
             "value": "Video"
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "影片"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ビデオ"
+          }
         }
       }
     },
@@ -398,6 +866,18 @@
             "state": "translated",
             "value": "Le tue foto preferite."
           }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你喜愛的照片。"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "お気に入りの写真。"
+          }
         }
       }
     },
@@ -407,6 +887,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "La tua libreria: %@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你的圖庫：%@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自分のライブラリ：%@"
           }
         }
       }
